@@ -44,10 +44,10 @@ The analysis process involved:
 
 ## Files in This Repository
 
-- **2market_technical_report.pdf** – detailed report describing the data, analysis process, and findings
-- **2_market_technical report_appendix_sql_screen_shots - screen shots of SQL queries used in exploratory analysis
-- **2market_dashboard_overview_and_insights – presentation to stakeholders giving an overview of the dashboard, findings, and recommendations  
-- **README.md** – project overview and documentation  
+- 2market_technical_report.pdf** – detailed report describing the data, analysis process, and findings
+- 2_market_technical report_appendix_sql_screen_shots - screen shots of SQL queries used in exploratory analysis
+- 2market_dashboard_overview_and_insights – presentation to stakeholders giving an overview of the dashboard, findings, and recommendations  
+- README.md – project overview and documentation  
 
 The live dashboard can be viewed here:  
 [2Market Tableau Public Dashboard](https://public.tableau.com/app/profile/adrian.yates/viz/2market_dashboard_public/Demographics)
